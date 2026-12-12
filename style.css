@@ -105,6 +105,11 @@ td { color: var(--berry); font-weight: 650; white-space: nowrap; text-align: rig
 .people { display: grid; grid-template-columns: repeat(3, 1fr); gap: 40px 20px; text-align: center; }
 figure { margin: 0; font-size: 15px; }
 figure img { width: 150px; height: 150px; border-radius: 50%; object-fit: cover; object-position: 50% 30%; }
+figure img[src="assets/people/amy.jpg"] {
+  object-position: 50% 52%;
+  padding-inline: 6px;
+  background: url("assets/people/amy.jpg") center 52% / cover;
+}
 figcaption a { display: block; font-weight: 700; margin: 7px 0 3px; font-size: 19px; color: var(--plum); text-decoration: none; }
 figcaption a:hover { text-decoration: underline; }
 .map { margin-top: 28px; border-radius: 14px; overflow: hidden; border: 1px solid var(--line); }
