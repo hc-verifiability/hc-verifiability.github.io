@@ -23,12 +23,12 @@ updateHeader();
 new ResizeObserver(updateHeader).observe(header);
 window.addEventListener('scroll', highlightSection, { passive: true });
 
-// Midnight in Pittsburgh on the first day of CHI. Workshop time is still pending.
-const opening = Date.parse('2027-05-10T00:00:00-04:00');
+// Submissions close when February 11 ends Anywhere on Earth (UTC−12).
+const deadline = Date.parse('2027-02-12T00:00:00-12:00');
 const digits = document.querySelectorAll('[role="timer"] b');
 
 function updateCountdown() {
-  const remaining = Math.ceil((opening - Date.now()) / 1000);
+  const remaining = Math.ceil((deadline - Date.now()) / 1000);
   if (remaining <= 0) {
     document.querySelector('.countdown').hidden = true;
     return;
