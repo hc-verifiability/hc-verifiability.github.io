@@ -119,8 +119,6 @@ p:last-child { margin-bottom: 0; }
   text-decoration: none;
 }
 .submission-actions a:hover { background: var(--plum); }
-.submission-actions button:disabled { background: #f2e6e6; color: #634e5e; }
-.submission-actions small { font-weight: 500; }
 dl, .sessions { margin: auto; max-width: 800px; }
 dl div, .map-info { display: flex; justify-content: space-between; gap: 12px; }
 dl div { padding: 18px 12px; }
